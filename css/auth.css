@@ -1,0 +1,26 @@
+.auth-page{min-height:100vh;padding:36px;background:linear-gradient(135deg,#f8fbff,#eef6ff)}
+.auth-shell{
+  width:min(1180px,95%);margin:auto;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr 1fr;overflow:hidden;min-height:720px;
+}
+.auth-left{background:linear-gradient(135deg,#f8fbff,#eaf3ff);padding:52px;display:flex;flex-direction:column;justify-content:space-between}
+.auth-left h1{font-size:52px;margin:60px 0 10px}
+.auth-left h2{font-size:28px;margin-bottom:28px}
+.auth-left p{font-size:20px;color:#42526e;max-width:420px}
+.auth-ill{height:290px;border-radius:24px;background:linear-gradient(135deg,#eef7ff,#dbeaff);position:relative;overflow:hidden}
+.auth-right{padding:70px 72px;display:flex;flex-direction:column;justify-content:center}
+.auth-right h1{font-size:38px;margin-bottom:6px}
+.auth-right > p{color:var(--muted);font-size:18px;margin-bottom:28px}
+.auth-options{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 18px}
+.role-option{border:1.5px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;display:flex;gap:10px;align-items:center}
+.role-option.active{border-color:var(--primary);background:#f2f7ff}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.auth-actions{display:flex;align-items:center;justify-content:space-between;margin:15px 0 25px;color:#475671}
+.divider{display:flex;align-items:center;gap:18px;margin:28px 0;color:var(--muted)}
+.divider::before,.divider::after{content:"";height:1px;background:var(--line);flex:1}
+.social-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.center-text{text-align:center;margin-top:20px;color:#53627d}
+.company-fields{background:#f7fbff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+.password-field{position:relative}
+.password-field button{position:absolute;right:12px;top:50%;transform:translateY(-50%);border:none;background:none;cursor:pointer;font-size:18px}
+.password-field input{padding-right:45px}

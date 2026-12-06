@@ -1,0 +1,31 @@
+@media(max-width:1000px){
+  .hero-grid,.auth-shell,.detail-grid,.dash-grid{grid-template-columns:1fr}
+  .job-card-grid,.companies{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .job-row{grid-template-columns:70px 1fr;gap:14px}
+  .jobs-layout{grid-template-columns:1fr}
+  .filters{position:static}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .app-layout{grid-template-columns:1fr}
+  .sidebar{position:fixed;left:-280px;z-index:30;transition:.25s}
+  .sidebar.open{left:0}
+  .mobile-toggle{display:block;border:0;background:white;font-size:28px}
+  .topbar{padding:0 16px}
+}
+@media(max-width:760px){
+  .menu-btn{display:block}
+  .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .nav-links a.active::after{display:none}
+  .hero h1,.page-hero h1{font-size:40px}
+  .search-panel,.search-wide,.form-grid,.form-row,.auth-options,.social-row{grid-template-columns:1fr}
+  .job-card-grid,.companies,.stats-grid,.profile-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-wrap:wrap;text-align:center}
+  .auth-left,.auth-right{padding:32px 24px}
+  .auth-left h1{font-size:38px}
+  .application-card{grid-template-columns:1fr}
+  .top-search{display:none}
+  .main-content{padding:22px 16px}
+  .welcome-banner{padding:24px}
+}

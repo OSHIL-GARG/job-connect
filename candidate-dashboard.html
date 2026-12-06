@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidate Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <div class="app-layout">
+    <aside class="sidebar"><a class="logo" href="index.html">
+        <div class="logo-icon">💼</div>Job<span>Connect</span>
+      </a>
+      <nav class="side-links"><a class="active" href="candidate-dashboard.html">🏠 Dashboard</a><a class=""
+          href="jobs.html">🔍 View Jobs</a><a class="" href="candidate-applications.html">📋 Applied Jobs</a><a class=""
+          href="saved-jobs.html">🔖 Saved Jobs</a><a class="" href="candidate-profile.html">👤 My Profile</a><button
+          class="logout" data-logout>↪ Logout</button></nav>
+      <div class="sidebar-help"><b>Upgrade Your Career</b>
+        <p class="text-muted">Explore top jobs and kickstart your dream career.</p><a class="btn btn-primary"
+          href="jobs.html">Explore Jobs</a>
+      </div>
+    </aside>
+    <main>
+      <div class="topbar"><button class="mobile-toggle">☰</button>
+        <div class="top-search"><input placeholder="Search jobs, company, skills..."></div>
+        <div class="user-box"><span>🔔</span>
+          <div class="avatar" data-user-name>U</div>
+          <div><b data-user-name>User</b>
+            <p class="text-muted" data-user-role></p>
+          </div>
+        </div>
+      </div>
+      <div class="main-content">
+        <div class="welcome-banner">
+          <div>
+            <h1>Welcome, <span data-user-name>Candidate</span> 👋</h1>
+            <p>Track your applications and explore new opportunities.</p><br><a class="btn btn-primary"
+              href="jobs.html">Browse Jobs →</a>
+          </div>
+          <div class="illustration" style="width:360px;height:150px"></div>
+        </div>
+        <div class="stats-grid" id="candidateStats"></div>
+        <div class="dash-grid">
+          <section class="card panel">
+            <div class="section-head">
+              <h2>Recommended Jobs</h2><a class="link-primary" href="jobs.html">View all jobs →</a>
+            </div>
+            <div class="recommend-grid" id="recommendedJobs"></div>
+          </section>
+          <section class="card panel">
+            <h2>My Tasks</h2>
+            <p>✅ Complete your profile</p>
+            <p>✅ Upload your resume</p>
+            <p>⬜ Apply to 3 jobs</p>
+            <p>⬜ Add skills to profile</p>
+          </section>
+        </div><br>
+        <section class="card panel">
+          <div class="section-head">
+            <h2>Recent Applications</h2><a class="link-primary" href="candidate-applications.html">View all →</a>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Job Title</th>
+                  <th>Company</th>
+                  <th>Applied On</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="recentApplications"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/candidateDashboard.js"></script>
+</body>
+
+</html>

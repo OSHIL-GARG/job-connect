@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply Job - JobConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <header class="main-header">
+    <div class="container navbar"><a class="logo" href="index.html">
+        <div class="logo-icon">💼</div>Job<span>Connect</span>
+      </a>
+      <nav class="nav-links"><a href="jobs.html">Back to Jobs</a><a href="candidate-dashboard.html">Dashboard</a></nav>
+    </div>
+  </header>
+  <main class="container detail-grid">
+    <section class="card apply-card">
+      <a class="link-primary" href="jobs.html">← Back to Jobs</a>
+      <h1 style="margin:20px 0 5px">Apply for Job</h1>
+      <p class="text-muted">Fill in your details to apply for this job</p>
+      <div id="applyJobSummary" class="card job-card" style="margin:25px 0"></div>
+      <form id="applyForm">
+        <div class="form-group"><label>Resume (PDF/DOC/DOCX)</label><input id="resumeFile" type="file"
+            accept=".pdf,.doc,.docx"></div>
+        <p class="text-muted">Upload your updated resume. This frontend stores only file name.</p>
+        <div class="form-group"><label>Cover Letter</label><textarea id="coverLetter"
+            placeholder="Write a few lines about yourself and why you are interested in this role..."></textarea></div>
+        <button class="btn btn-primary" type="submit">✈ Submit Application</button>
+        <a class="btn btn-outline" href="jobs.html">Cancel</a>
+      </form>
+    </section>
+    <aside>
+      <div class="card side-card" id="applyJobSide"></div><br>
+      <div class="card side-card">
+        <h2>Required Skills</h2>
+        <div class="tags" id="applySkills"></div>
+      </div>
+    </aside>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/applyJob.js"></script>
+</body>
+
+</html>

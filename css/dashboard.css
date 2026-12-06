@@ -1,0 +1,41 @@
+.app-layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh;background:#f8fbff}
+.sidebar{
+  background:#fff;border-right:1px solid var(--line);padding:26px 22px;position:sticky;top:0;height:100vh;
+  display:flex;flex-direction:column;gap:24px
+}
+.sidebar .logo{font-size:27px}
+.side-links{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.side-links a,.side-links button{
+  border:0;background:transparent;text-align:left;border-radius:12px;padding:14px 16px;font-size:16px;font-weight:700;color:#24324b;cursor:pointer;
+  display:flex;align-items:center;gap:12px
+}
+.side-links a.active,.side-links a:hover,.side-links button:hover{background:#eaf2ff;color:var(--primary)}
+.side-links .logout{color:#ef4444;margin-top:20px;border-top:1px solid var(--line)}
+.sidebar-help{margin-top:auto;background:linear-gradient(135deg,#f4f9ff,#eaf3ff);border:1px solid var(--line);border-radius:18px;padding:18px}
+.topbar{
+  height:82px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:10
+}
+.top-search{width:min(560px,55%);position:relative}
+.top-search input{width:100%;border:1px solid var(--line);border-radius:12px;padding:14px 45px 14px 18px}
+.user-box{display:flex;align-items:center;gap:12px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#1f7cff,#7c3aed);display:grid;place-items:center;color:#fff;font-weight:900}
+.main-content{padding:30px 34px}
+.welcome-banner{
+  background:linear-gradient(135deg,#eff6ff,#dceaff);border:1px solid #c8dcff;border-radius:18px;padding:34px;
+  display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;overflow:hidden
+}
+.welcome-banner h1{font-size:36px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:24px}
+.stat-card{padding:24px;display:flex;align-items:center;gap:18px}
+.stat-icon{width:62px;height:62px;border-radius:18px;background:#e8f1ff;color:var(--primary);display:grid;place-items:center;font-size:28px}
+.stat-card h2{font-size:34px}
+.dash-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:20px}
+.panel{padding:22px}
+.panel h2{margin-bottom:16px}
+.recommend-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.small-job{padding:14px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.small-job .company-logo{width:55px;height:55px;font-size:15px;margin-bottom:12px}
+.application-list{display:flex;flex-direction:column;gap:16px}
+.application-card{padding:20px;display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:center}
+.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mobile-toggle{display:none}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - JobConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="auth-page">
+  <div class="auth-shell">
+    <div class="auth-left">
+      <div>
+        <a class="logo" href="index.html">
+          <div class="logo-icon">💼</div>Job<span>Connect</span>
+        </a>
+        <h1>Welcome Back!</h1>
+        <h2>Login to your account</h2>
+        <p>Explore thousands of jobs and find the perfect opportunity for your career.</p>
+      </div>
+      <div class="auth-ill">
+        <div class="illustration">
+          <div class="city"></div>
+          <div class="float-card one">🔍</div>
+          <div class="float-card two">JOBS</div>
+          <div class="person-head"></div>
+          <div class="person-body"></div>
+          <div class="laptop"></div>
+          <div class="desk"></div>
+        </div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <h1>Login</h1>
+      <p>Access your account</p>
+      <form id="loginForm">
+        <div class="form-group"><label>Email Address</label><input id="loginEmail" type="email"
+            placeholder="Enter your email"></div>
+        <div class="form-group"><label>Password</label>
+          <div class="password-field"><input id="loginPassword" type="password"
+              placeholder="Enter your password"><button type="button" data-toggle-password>👁</button></div>
+        </div>
+        <div class="auth-actions"><label><input type="checkbox"> Remember me</label><a class="link-primary"
+            href="#">Forgot password?</a></div>
+        <button class="btn btn-primary" style="width:100%" type="submit">Login</button>
+      </form>
+      <div class="divider">OR</div>
+      <div class="social-row"><button class="btn btn-outline">G Login with Google</button><button
+          class="btn btn-outline">in Login with LinkedIn</button></div>
+      <p class="center-text">Don't have an account? <a class="link-primary" href="register.html">Sign up</a></p>
+    </div>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>

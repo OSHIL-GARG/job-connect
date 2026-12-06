@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Posted Jobs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar"><a class="logo" href="index.html">
+                <div class="logo-icon">💼</div>Job<span>Connect</span>
+            </a>
+            <nav class="side-links"><a class="" href="recruiter-dashboard.html">🏠 Dashboard</a><a class=""
+                    href="post-job.html">➕ Post Job</a><a class="active" href="recruiter-jobs.html">💼 My Jobs</a><a
+                    class="" href="recruiter-applications.html">👥 Applications</a><a class=""
+                    href="recruiter-profile.html">👤 Profile</a><button class="logout" data-logout>↪ Logout</button>
+            </nav>
+            <div class="sidebar-help"><b>Need help?</b>
+                <p class="text-muted">Visit Help Center for recruiter tips.</p><button class="btn btn-outline">Contact
+                    Support</button>
+            </div>
+        </aside>
+        <main>
+            <div class="topbar"><button class="mobile-toggle">☰</button>
+                <div class="top-search"><input placeholder="Search jobs, company, skills..."></div>
+                <div class="user-box"><span>🔔</span>
+                    <div class="avatar" data-user-name>U</div>
+                    <div><b data-user-name>User</b>
+                        <p class="text-muted" data-user-role></p>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content">
+                <div class="section-head">
+                    <div>
+                        <h1>My Posted Jobs</h1>
+                        <p class="text-muted">View and manage jobs posted by you.</p>
+                    </div><a class="btn btn-primary" href="post-job.html">+ Post New Job</a>
+                </div>
+                <div class="stats-grid" id="recruiterJobsStats"></div>
+                <div class="search-wide" style="grid-template-columns:1fr 300px">
+                    <div class="input-wrap"><span class="icon">🔍</span><input id="recruiterJobSearch"
+                            placeholder="Search by job title"></div><select id="recruiterJobStatus">
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Paused</option>
+                        <option>Closed</option>
+                    </select>
+                </div><br>
+                <section class="card panel">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Job Details</th>
+                                    <th>Location</th>
+                                    <th>Type</th>
+                                    <th>Status</th>
+                                    <th>Posted</th>
+                                    <th>Applications</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="recruiterJobsTable"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="js/common.js"></script>
+    <script src="js/recruiterJobs.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applications Received</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar"><a class="logo" href="index.html">
+                <div class="logo-icon">💼</div>Job<span>Connect</span>
+            </a>
+            <nav class="side-links"><a class="" href="recruiter-dashboard.html">🏠 Dashboard</a><a class=""
+                    href="post-job.html">➕ Post Job</a><a class="" href="recruiter-jobs.html">💼 My Jobs</a><a
+                    class="active" href="recruiter-applications.html">👥 Applications</a><a class=""
+                    href="recruiter-profile.html">👤 Profile</a><button class="logout" data-logout>↪ Logout</button>
+            </nav>
+            <div class="sidebar-help"><b>Need help?</b>
+                <p class="text-muted">Visit Help Center for recruiter tips.</p><button class="btn btn-outline">Contact
+                    Support</button>
+            </div>
+        </aside>
+        <main>
+            <div class="topbar"><button class="mobile-toggle">☰</button>
+                <div class="top-search"><input placeholder="Search jobs, company, skills..."></div>
+                <div class="user-box"><span>🔔</span>
+                    <div class="avatar" data-user-name>U</div>
+                    <div><b data-user-name>User</b>
+                        <p class="text-muted" data-user-role></p>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content">
+                <h1>Applications Received</h1>
+                <p class="text-muted">View applications for your posted jobs.</p><br>
+                <div class="stats-grid" id="recruiterAppStats"></div>
+                <div class="card panel">
+                    <div class="search-wide" style="grid-template-columns:1fr 220px 220px">
+                        <div class="input-wrap"><span class="icon">🔍</span><input id="appSearch"
+                                placeholder="Search by candidate email or job title..."></div><select
+                            id="filterJob"></select><select id="filterStatus">
+                            <option>All Status</option>
+                            <option>Applied</option>
+                            <option>Shortlisted</option>
+                            <option>In Review</option>
+                            <option>Rejected</option>
+                        </select>
+                    </div><br>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Candidate Email</th>
+                                    <th>Job Title</th>
+                                    <th>Resume Link</th>
+                                    <th>Cover Letter</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="applicationsTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/common.js"></script>
+    <script src="js/applications.js"></script>
+</body>
+
+</html>

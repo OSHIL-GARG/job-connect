@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post New Job</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar"><a class="logo" href="index.html">
+                <div class="logo-icon">💼</div>Job<span>Connect</span>
+            </a>
+            <nav class="side-links"><a class="" href="recruiter-dashboard.html">🏠 Dashboard</a><a class="active"
+                    href="post-job.html">➕ Post Job</a><a class="" href="recruiter-jobs.html">💼 My Jobs</a><a class=""
+                    href="recruiter-applications.html">👥 Applications</a><a class="" href="recruiter-profile.html">👤
+                    Profile</a><button class="logout" data-logout>↪ Logout</button></nav>
+            <div class="sidebar-help"><b>Need help?</b>
+                <p class="text-muted">Visit Help Center for recruiter tips.</p><button class="btn btn-outline">Contact
+                    Support</button>
+            </div>
+        </aside>
+        <main>
+            <div class="topbar"><button class="mobile-toggle">☰</button>
+                <div class="top-search"><input placeholder="Search jobs, company, skills..."></div>
+                <div class="user-box"><span>🔔</span>
+                    <div class="avatar" data-user-name>U</div>
+                    <div><b data-user-name>User</b>
+                        <p class="text-muted" data-user-role></p>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content">
+                <h1>Post New Job</h1>
+                <p class="text-muted">Create a new job listing for candidates.</p><br>
+                <div class="stats-grid" id="postJobStats"></div>
+                <div class="detail-grid">
+                    <section class="card panel">
+                        <h2>Job Details</h2>
+                        <form id="postJobForm" class="form-grid">
+                            <div class="form-group"><label>Job Title *</label><input id="jobTitle" required></div>
+                            <div class="form-group"><label>Company Name *</label><input id="postCompany" required></div>
+                            <div class="form-group"><label>Location *</label><input id="postLocation" required></div>
+                            <div class="form-group"><label>Salary *</label><input id="postSalary" required></div>
+                            <div class="form-group"><label>Job Type *</label><select id="postType">
+                                    <option>Internship</option>
+                                    <option>Full Time</option>
+                                    <option>Part Time</option>
+                                    <option>Remote</option>
+                                </select></div>
+                            <div class="form-group"><label>Experience Required *</label><select id="postExperience">
+                                    <option>Fresher</option>
+                                    <option>1-2 Years</option>
+                                    <option>3+ Years</option>
+                                </select></div>
+                            <div class="form-group"><label>Skills Required *</label><input id="postSkills"
+                                    placeholder="Java, SQL, HTML"></div>
+                            <div class="form-group"><label>Last Date To Apply *</label><input id="postLastDate"
+                                    type="date"></div>
+                            <div class="form-group"><label>Posted Date *</label><input id="postDate" type="date"></div>
+                            <div class="form-group"><label>Status *</label><select id="postStatus">
+                                    <option>Active</option>
+                                    <option>Paused</option>
+                                    <option>Closed</option>
+                                </select></div>
+                            <div class="form-group" style="grid-column:1/-1"><label>Description *</label><textarea
+                                    id="postDescription"></textarea></div>
+                            <div style="grid-column:1/-1"><button class="btn btn-outline" type="button"
+                                    id="previewBtn">👁 Preview</button> <button class="btn btn-primary" type="submit">✈
+                                    Post Job</button></div>
+                        </form>
+                    </section>
+                    <aside>
+                        <div class="card side-card">
+                            <h2>Job Preview</h2>
+                            <div id="jobPreview"></div>
+                        </div><br>
+                        <div class="card side-card">
+                            <h2>Recruiter Tips</h2>
+                            <p>✅ Write a clear title.</p>
+                            <p>✅ Add relevant skills.</p>
+                            <p>✅ Review details before posting.</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/common.js"></script>
+    <script src="js/postJob.js"></script>
+</body>
+
+</html>

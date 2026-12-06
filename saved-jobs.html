@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Jobs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar"><a class="logo" href="index.html">
+                <div class="logo-icon">💼</div>Job<span>Connect</span>
+            </a>
+            <nav class="side-links"><a class="" href="candidate-dashboard.html">🏠 Dashboard</a><a class=""
+                    href="jobs.html">🔍 View Jobs</a><a class="" href="candidate-applications.html">📋 Applied
+                    Jobs</a><a class="active" href="saved-jobs.html">🔖 Saved Jobs</a><a class=""
+                    href="candidate-profile.html">👤 My Profile</a><button class="logout" data-logout>↪ Logout</button>
+            </nav>
+            <div class="sidebar-help"><b>Upgrade Your Career</b>
+                <p class="text-muted">Explore top jobs and kickstart your dream career.</p><a class="btn btn-primary"
+                    href="jobs.html">Explore Jobs</a>
+            </div>
+        </aside>
+        <main>
+            <div class="topbar"><button class="mobile-toggle">☰</button>
+                <div class="top-search"><input placeholder="Search jobs, company, skills..."></div>
+                <div class="user-box"><span>🔔</span>
+                    <div class="avatar" data-user-name>U</div>
+                    <div><b data-user-name>User</b>
+                        <p class="text-muted" data-user-role></p>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content">
+                <h1>Saved Jobs</h1>
+                <p class="text-muted">Jobs you saved for later.</p><br>
+                <div class="jobs-list" id="savedJobsList"></div>
+            </div>
+        </main>
+    </div>
+    <script src="js/common.js"></script>
+    <script src="js/candidateDashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobConnect - Find Your Dream Job</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="container navbar">
+      <a class="logo" href="index.html">
+        <div class="logo-icon">💼</div>Job<span>Connect</span>
+      </a>
+      <button class="menu-btn">☰</button>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a class="" href="jobs.html">Jobs</a>
+        <a href="index.html#about">About</a>
+        <a class="" href="login.html">Login</a>
+        <a class="btn btn-primary" href="register.html">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Find Your Dream Job</h1>
+        <p>Search thousands of jobs from top companies by skill, location, or company name.</p>
+        <form class="search-panel" id="homeSearchForm">
+          <div class="input-wrap"><span class="icon">🔍</span><input id="homeKeyword" placeholder="Job title or skill">
+          </div>
+          <div class="input-wrap"><span class="icon">📍</span><input id="homeLocation" placeholder="Location"></div>
+          <button class="btn btn-primary" type="submit">Search Jobs</button>
+        </form>
+      </div>
+      <div class="hero-art">
+  <img src="assets/images/hero-job.jpeg" alt="JobConnect Hero Illustration" class="hero-img">
+</div>
+    </div>
+  </section>
+  <section class="home-section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured Jobs</h2><a class="link-primary" href="jobs.html">View all jobs →</a>
+      </div>
+      <div class="job-card-grid" id="featuredJobs"></div>
+    </div>
+  </section>
+  <section class="home-section" id="about">
+    <div class="container">
+      <h2>Top Companies</h2>
+      <div class="companies">
+        <div class="company-box">🔷 TechNova</div>
+        <div class="company-box">💻 CodeWorks</div>
+        <div class="company-box">🧭 InnoSoft</div>
+        <div class="company-box">👥 NextHire</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo" style="color:white;font-size:26px">
+          <div class="logo-icon">💼</div>Job<span>Connect</span>
+        </div>
+        <p>Connecting talent with opportunities.<br>Your dream job is just a search away.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3><a href="index.html">Home</a><a href="jobs.html">Jobs</a><a href="#about">About Us</a>
+      </div>
+      <div>
+        <h3>For Job Seekers</h3><a href="jobs.html">Browse Jobs</a><a href="register.html">Register</a><a
+          href="login.html">Login</a>
+      </div>
+      <div>
+        <h3>For Employers</h3><a href="post-job.html">Post a Job</a><a href="recruiter-applications.html">Browse
+          Candidates</a><a href="#">Pricing</a>
+      </div>
+      <div>
+        <h3>Contact Us</h3>
+        <p>✉ support@jobconnect.com</p>
+        <p>☎ +91 98765 43210</p>
+        <p>📍 Gurugram, Haryana, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 JobConnect. All rights reserved. <span>|</span> Privacy Policy <span>|</span>
+      Terms & Conditions</div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/jobs.js"></script>
+</body>
+
+</html>

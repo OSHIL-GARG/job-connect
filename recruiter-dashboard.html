@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruiter Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar"><a class="logo" href="index.html">
+                <div class="logo-icon">💼</div>Job<span>Connect</span>
+            </a>
+            <nav class="side-links"><a class="active" href="recruiter-dashboard.html">🏠 Dashboard</a><a class=""
+                    href="post-job.html">➕ Post Job</a><a class="" href="recruiter-jobs.html">💼 My Jobs</a><a class=""
+                    href="recruiter-applications.html">👥 Applications</a><a class="" href="recruiter-profile.html">👤
+                    Profile</a><button class="logout" data-logout>↪ Logout</button></nav>
+            <div class="sidebar-help"><b>Need help?</b>
+                <p class="text-muted">Visit Help Center for recruiter tips.</p><button class="btn btn-outline">Contact
+                    Support</button>
+            </div>
+        </aside>
+        <main>
+            <div class="topbar"><button class="mobile-toggle">☰</button>
+                <div class="top-search"><input placeholder="Search jobs, company, skills..."></div>
+                <div class="user-box"><span>🔔</span>
+                    <div class="avatar" data-user-name>U</div>
+                    <div><b data-user-name>User</b>
+                        <p class="text-muted" data-user-role></p>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content">
+                <div class="welcome-banner">
+                    <div>
+                        <h1>Welcome back, <span data-user-name>Recruiter</span>! 👋</h1>
+                        <p>Manage your job postings and track applications.</p>
+                    </div>
+                    <div class="illustration" style="width:360px;height:150px"></div>
+                </div>
+                <div class="stats-grid" id="recruiterStats"></div>
+                <div class="dash-grid">
+                    <section class="card panel">
+                        <h2>My Recent Jobs</h2>
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Job Title</th>
+                                        <th>Location</th>
+                                        <th>Applications</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="recentRecruiterJobs"></tbody>
+                            </table>
+                        </div><br><a class="btn btn-primary" href="recruiter-jobs.html">View All Jobs</a>
+                    </section>
+                    <section class="card panel">
+                        <h2>Quick Actions</h2><a class="btn btn-primary" style="width:100%;margin:8px 0"
+                            href="post-job.html">+ Post New Job</a><a class="btn btn-outline"
+                            style="width:100%;margin:8px 0" href="recruiter-jobs.html">💼 View My Jobs</a><a
+                            class="btn btn-outline" style="width:100%;margin:8px 0"
+                            href="recruiter-applications.html">👥 View Applications</a>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/common.js"></script>
+    <script src="js/recruiterDashboard.js"></script>
+</body>
+
+</html>
